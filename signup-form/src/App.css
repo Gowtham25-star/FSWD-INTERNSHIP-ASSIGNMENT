@@ -1,0 +1,88 @@
+/* Basic reset */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f2f2f2;
+}
+
+/* Main container */
+.container {
+  width: 90%;
+  max-width: 400px;
+  margin: 60px auto;
+  padding: 20px;
+  background-color: white;
+  border-radius: 8px;
+  text-align: center;
+}
+
+/* Title */
+h1 {
+  margin-bottom: 20px;
+}
+
+/* Form layout */
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+/* Input fields */
+input {
+  width: 100%;
+  padding: 10px;
+  font-size: 14px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+/* When user clicks input */
+input:focus {
+  border-color: #3498db;
+  outline: none;
+}
+/* Password box */
+.password-box {
+  position: relative;
+}
+
+/* Input */
+.password-box input {
+  width: 100%;
+  padding: 10px;
+  padding-right: 10px; /* space for Show/Hide */
+}
+
+/* Show/Hide inside input */
+.toggle {
+  position: absolute;
+  right: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  cursor: pointer;
+  color: #3498db;
+  font-size: 13px;
+}
+
+/* Button */
+button {
+  padding: 10px;
+  background-color: #3498db;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+/* Button hover */
+button:hover {
+  background-color: #2980b9;
+}
+
+/* Error message */
+.error {
+  color: red;
+  font-size: 13px;
+  text-align: left;
+}
